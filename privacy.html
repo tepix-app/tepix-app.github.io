@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tepix – politica de confidențialitate</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<div class="brand">Tepix</div>
+<nav><a href="index.html">Acasă</a><a href="support.html">Ajutor</a><a href="privacy.html">Confidențialitate</a><a href="#en" lang="en">English</a></nav>
+
+<h1>Politica de confidențialitate</h1>
+<p class="meta">Actualizată la: 16 decembrie 2026. Se referă la aplicația Tepix pentru iPhone (cu extensia ei de partajare) și la extensia Tepix pentru Chrome, Edge și Firefox.</p>
+
+<div class="box">
+<p><strong>Pe scurt.</strong> Tepix analizează mesajele și linkurile pe dispozitivul tău. Extensia de browser verifică singură paginile pe care le deschizi numai după ce îți dai acordul pe ecranul ei de pornire. Singurul trafic de rețea pe care îl face singur este descărcarea unor fișiere publice, semnate, cu reguli și alerte. Ca la orice cerere web, serverul care le găzduiește vede adresa ta IP. Nu există conturi, statistici de utilizare sau reclame, iar dezvoltatorul nu colectează date din aplicație sau din extensie.</p>
+</div>
+
+<h2>Traficul de rețea</h2>
+<ul>
+<li><strong>Către ce server:</strong> <code>tepix-app.github.io</code>, peste HTTPS, în folderul <code>/tepix-data/v1/</code>.</li>
+<li><strong>Ce cereri:</strong> la o verificare se cer două fișiere mici de versiune, <code>rules.version.json</code> și <code>alerts.version.json</code>. Numai dacă unul anunță date mai noi se cere și fișierul cu date, <code>rules.json</code> sau <code>alerts.json</code>. Adică 2 până la 4 cereri la o verificare.</li>
+<li><strong>Cât de des:</strong> după ce serverul a răspuns, următoarea verificare nu pornește mai devreme de 24 de ore. Dacă nu ai conexiune, cererea expiră sau verificarea e întreruptă, Tepix încearcă din nou mai târziu, deci atunci pot fi mai multe încercări într-o zi. Schimbarea ceasului înapoi poate declanșa și ea o verificare.</li>
+<li><strong>Separat pentru fiecare:</strong> aplicația și extensia din fiecare browser (și din fiecare profil de browser) își fac propria verificare. Dacă le folosești pe mai multe, cererile se adună.</li>
+<li><strong>Când:</strong> aplicația, când o deschizi sau când iOS îi dă voie să se actualizeze în fundal. Extensia, numai cât timp verificarea automată este pornită: când o pornești, când pornește browserul, la instalare sau actualizare ori când deschizi o pagină web. Extensia de partajare nu face nicio cerere.</li>
+<li><strong>Ce conține cererea:</strong> numele fișierului. Tepix nu pune în ea mesajul tău, linkul verificat, adresa paginii deschise sau vreun identificator creat de noi și nu trimite cookie-uri. Sistemul de operare sau browserul adaugă antetele lui obișnuite, de exemplu numele și versiunea programului care cere fișierul și preferința de limbă. Un browser poate adăuga și originea extensiei (adresa ei internă).</li>
+<li><strong>Ce vede serverul:</strong> adresa ta IP, ora cererii, fișierul cerut și antetele de mai sus.</li>
+</ul>
+
+<h2>Găzduirea</h2>
+<p>Fișierele de date sunt găzduite pe GitHub Pages, la adresa de mai sus. Această politică și paginile de ajutor sunt găzduite tot pe GitHub Pages. Furnizorul de găzduire poate păstra jurnale proprii (de exemplu adrese IP și ora accesării), după propriile reguli. Nu controlăm acele jurnale și nu le folosim ca să identificăm utilizatorii. Aceste pagini nu au scripturi, cookie-uri sau resurse încărcate de pe alte site-uri.</p>
+
+<h2>Aplicația pentru iPhone</h2>
+<h3>Ce se prelucrează pe telefon</h3>
+<p>Textul pe care îl lipești sau îl scrii și textul ori linkul pe care îl trimiți prin partajare sunt analizate pe telefon. Tepix nu le trimite nicăieri, nu le salvează în fișierele lui și nu le scrie în jurnale.</p>
+<h3>Ce păstrează aplicația</h3>
+<ul>
+<li>ultimele fișiere cu reguli și alerte descărcate și verificate (date publice, aceleași pentru toată lumea);</li>
+<li>data și ora ultimei verificări de actualizări.</li>
+</ul>
+<p>Nu păstrează istoric al mesajelor sau al linkurilor verificate. Ștergerea aplicației îi șterge spațiul de stocare, după regulile iOS.</p>
+<h3>Ce poate ajunge în afara aplicației</h3>
+<ul>
+<li><strong>Butonul „Copiază mesajul”</strong> pune mesajul în clipboardul telefonului, doar pe acest dispozitiv, cu expirare după 5 minute. Până atunci, îl poate lipi oricine îți folosește telefonul.</li>
+<li><strong>Comutatorul de aplicații din iOS</strong> arată o miniatură a fiecărei aplicații, făcută de iOS. Dacă ai un mesaj pe ecranul Verifică, textul lui poate apărea în acea miniatură. Apasă „Șterge” înainte să ieși, dacă nu vrei asta.</li>
+<li><strong>Butoanele care deschid altceva</strong> (apel la 1911, raportare pe pnrisc.dnsc.ro, sursa unei alerte pe dnsc.ro, e-mail către noi) predau acțiunea către Telefon, browser sau Mail, doar când le apeși. De acolo se aplică regulile acelor aplicații și site-uri.</li>
+</ul>
+
+<h2>Extensia de browser</h2>
+<h3>Acordul pentru verificarea automată</h3>
+<ul>
+<li><strong>Cum îl dai:</strong> la instalare (sau la prima actualizare care aduce acest ecran), extensia deschide o pagină a ei care explică ce face și te întreabă. Verificarea automată pornește numai dacă apeși „Sunt de acord”. O poți porni și mai târziu, din butonul Tepix.</li>
+<li><strong>Fără acord:</strong> extensia nu verifică, nu păstrează și nu marchează adresele paginilor pe care le deschizi și nu descarcă reguli sau alerte. Poți verifica un link pe care îl scrii sau îl lipești în panoul ei, cu regulile pe care le are deja.</li>
+<li><strong>Cum îl retragi:</strong> deschide panoul Tepix din bara browserului și apasă „Oprește verificarea automată”. Verificarea se oprește, nu mai pornesc descărcări noi (una deja începută se poate termina) și se șterg rezultatele și adresele păstrate pentru filele deschise, alegerile „Continui pe riscul meu”, adresele din memorie și semnele „!” de pe iconiță. Ce a ajuns deja în istoricul browserului rămâne acolo până îl ștergi tu. Dezinstalarea extensiei șterge spațiul ei de stocare.</li>
+</ul>
+<h3>De ce cere fiecare permisiune</h3>
+<ul>
+<li><code>webNavigation</code>: ca să afle adresa paginii pe care o deschizi într-o filă și să o verifice. Browserul poate descrie permisiunea ca acces la istoricul de navigare. Extensia folosește adresele paginilor pe loc, pe calculatorul tău, și nu le trimite nicăieri. Nu citește conținutul paginilor.</li>
+<li><code>storage</code>: ca să păstreze datele cu reguli și alerte, momentul ultimei verificări și, pe durata sesiunii, rezultatul pentru filele deschise.</li>
+<li>accesul la <code>https://tepix-app.github.io/*</code>: ca să poată descărca fișierele de date de pe serverul de mai sus. Este singurul server la care are acces.</li>
+</ul>
+<h3>Ce păstrează extensia</h3>
+<ul>
+<li><strong>Permanent</strong> (<code>storage.local</code>): cele două seturi de date descărcate, cu fișierele lor de versiune, momentul ultimei verificări și răspunsul tău la ecranul de acord (da sau nu, cu versiunea întrebării). Nimic despre paginile vizitate.</li>
+<li><strong>Pe durata sesiunii de browser</strong> (<code>storage.session</code>, care se golește la închiderea browserului): pentru fiecare filă deschisă, adresa paginii web curente (primele 2048 de caractere), rezultatul verificării, motivele, domeniul și, dacă e cazul, adresa oficială. Se înlocuiește când deschizi altă pagină în filă și se șterge când închizi fila. Tot aici stau, pe filă, domeniile la care ai ales „Continui pe riscul meu”; acestea se șterg când închizi fila.</li>
+<li><strong>În memorie</strong>: cel mult 200 de adrese complete verificate recent, fiecare cu rezultatul ei. Închiderea filei nu le șterge. Se pierd când browserul oprește procesul extensiei și se golesc când sosesc date noi.</li>
+</ul>
+<h3>Ce rămâne în istoricul browserului</h3>
+<p>Pagina de avertisment a extensiei primește în propria ei adresă adresa paginii cu risc ridicat, ca să ți-o poată arăta. Browserul poate păstra această adresă în istoric, în filele restaurate sau în sincronizarea lui, ca pe orice adresă deschisă. Extensia nu poate șterge asta; o poți șterge tu din istoricul browserului.</p>
+<h3>Ferestre private</h3>
+<p>Extensia rulează în ferestrele private doar dacă îi dai voie din setările browserului. Dacă îi dai, adresele paginilor din filele private ajung în aceeași stare de sesiune și în aceeași memorie descrise mai sus, împreună cu cele din filele obișnuite. Starea unei file se șterge când închizi fila, dar adresele din memorie pot rămâne și după ce închizi fereastra privată, până când browserul oprește procesul extensiei.</p>
+<h3>Chrome Web Store: utilizare limitată</h3>
+<p>Folosirea informațiilor primite de la API-urile Google va respecta Chrome Web Store User Data Policy, inclusiv cerințele de utilizare limitată (Limited Use). Adresele paginilor sunt folosite numai ca să le verificăm de semne de înșelătorie și să îți arătăm rezultatul. Nu le vindem, nu le transferăm, nu le folosim pentru reclame sau pentru a evalua bonitatea cuiva și niciun om de la noi nu le poate citi, pentru că nu ajung la noi.</p>
+<h3>Linkul de raportare</h3>
+<p>Panoul extensiei are un link spre pnrisc.dnsc.ro. Dacă îl apeși, browserul deschide site-ul DNSC și se aplică regulile acelui site. Numărul 1911 este afișat ca text.</p>
+<h3>Linkul scris în panou</h3>
+<p>Un link pe care îl scrii în panoul extensiei este verificat pe loc. Nu este trimis, deschis sau salvat de extensie.</p>
+
+<h2>Ce nu facem</h2>
+<ul>
+<li>Nu avem conturi și nu cerem înregistrare.</li>
+<li>Nu avem statistici de utilizare, urmărire sau cod, al nostru ori de la terți, care să ne trimită rapoarte de erori. Dacă ai ales în iOS să împărtășești date de diagnostic cu dezvoltatorii, Apple ne poate pune la dispoziție rapoarte despre închideri neașteptate ale aplicației.</li>
+<li>Nu avem reclame.</li>
+<li>Nu vindem și nu dăm altora date despre tine.</li>
+</ul>
+<p>Apple, Google, Microsoft și Mozilla pot colecta, prin magazinele lor, prin sistem sau prin browser, date după propriile politici și setările tale. Asta nu trece prin Tepix.</p>
+
+<h2>Dacă ne scrii</h2>
+<p>Când ne trimiți un e-mail, primim adresa ta de e-mail și tot ce ai scris sau atașat. Folosim mesajul numai ca să îți răspundem și să corectăm regulile. Temeiul este interesul nostru legitim de a răspunde celor care ne scriu și de a repara Tepix. Căsuța este găzduită de Google (Gmail). Păstrăm mesajele cel mult 12 luni sau le ștergem mai devreme dacă ne ceri. Nu ne trimite parole, coduri sau date de card.</p>
+
+<h2>Cine răspunde de date și drepturile tale</h2>
+<p>Operatorul este echipa Tepix, cu contact la <a href="mailto:appsupportap@gmail.com">appsupportap@gmail.com</a>. Pentru datele dintr-un e-mail pe care ni l-ai trimis poți cere acces, rectificare, ștergere sau restricționarea prelucrării și te poți opune prelucrării. Scrie-ne la aceeași adresă; răspundem în cel mult o lună. Ai și dreptul să depui o plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (dataprotection.ro) sau la autoritatea din țara ta.</p>
+
+<h2>Limite</h2>
+<p>Această pagină descrie ce face Tepix cu datele. Ea nu promite nimic despre rezultatele verificării: când Tepix nu găsește semne de fraudă, asta nu e o garanție.</p>
+
+<h2>Schimbări și contact</h2>
+<p>Dacă se schimbă ceva din ce scrie aici, actualizăm pagina și data de sus. Întrebări: <a href="mailto:appsupportap@gmail.com">appsupportap@gmail.com</a>.</p>
+<p>Tepix nu este afiliat la DNSC, ANAF, Ghișeul.ro, la vreo bancă sau la vreo firmă de curierat.</p>
+
+<section class="lang-en" lang="en" id="en">
+<h1>Privacy policy</h1>
+<p class="meta">Updated: 16 December 2026. Covers the Tepix app for iPhone (with its share extension) and the Tepix extension for Chrome, Edge and Firefox.</p>
+
+<div class="box">
+<p><strong>In short.</strong> Tepix analyzes messages and links on your device. The browser extension checks the pages you open by itself only after you agree on its start screen. The only network traffic it makes on its own is the download of public, signed files with rules and alerts. As with any web request, the server hosting them sees your IP address. There are no accounts, usage statistics or ads, and the developer does not collect data from the app or the extension.</p>
+</div>
+
+<h2>Network traffic</h2>
+<ul>
+<li><strong>To which server:</strong> <code>tepix-app.github.io</code>, over HTTPS, folder <code>/tepix-data/v1/</code>.</li>
+<li><strong>Which requests:</strong> a check asks for two small version files, <code>rules.version.json</code> and <code>alerts.version.json</code>. Only if one announces newer data is the data file requested too, <code>rules.json</code> or <code>alerts.json</code>. That is 2 to 4 requests per check.</li>
+<li><strong>How often:</strong> once the server has answered, the next check does not start sooner than 24 hours later. If you are offline, the request times out or the check is interrupted, Tepix tries again later, so there can be more attempts in a day. Setting the clock back can also trigger a check.</li>
+<li><strong>Separately for each:</strong> the app and the extension in each browser (and in each browser profile) run their own check. If you use several, the requests add up.</li>
+<li><strong>When:</strong> the app, when you open it or when iOS lets it refresh in the background. The extension, only while automatic checking is on: when you turn it on, when the browser starts, on install or update, or when you open a web page. The share extension makes no requests.</li>
+<li><strong>What a request contains:</strong> the file name. Tepix does not put your message, the checked link, the address of an open page or any identifier created by us into it, and sends no cookies. The operating system or the browser adds its usual headers, for example the name and version of the program asking for the file and your language preference. A browser may also add the extension's origin (its internal address).</li>
+<li><strong>What the server sees:</strong> your IP address, the time of the request, the file requested and the headers above.</li>
+</ul>
+
+<h2>Hosting</h2>
+<p>The data files are hosted on GitHub Pages, at the address above. This policy and the help pages are hosted on GitHub Pages as well. The hosting provider may keep logs of its own (for example IP addresses and access times), under its own rules. We do not control those logs and do not use them to identify users. These pages have no scripts, no cookies and no resources loaded from other sites.</p>
+
+<h2>The iPhone app</h2>
+<h3>What is processed on the phone</h3>
+<p>Text you paste or type, and text or a link you send through the share menu, is analyzed on the phone. Tepix does not send it anywhere, does not save it in its files and does not write it to logs.</p>
+<h3>What the app keeps</h3>
+<ul>
+<li>the last downloaded and verified rules and alerts files (public data, the same for everyone);</li>
+<li>the date and time of the last update check.</li>
+</ul>
+<p>It keeps no history of checked messages or links. Deleting the app deletes its storage, subject to how iOS handles that.</p>
+<h3>What can leave the app's own space</h3>
+<ul>
+<li><strong>The “Copy the message” button</strong> puts the message on the phone's clipboard, on this device only, expiring after 5 minutes. Until then, anyone using your phone can paste it.</li>
+<li><strong>The iOS app switcher</strong> shows a thumbnail of each app, made by iOS. If a message is on the Check screen, its text can appear in that thumbnail. Tap “Clear” before leaving if you do not want that.</li>
+<li><strong>Buttons that open something else</strong> (calling 1911, reporting at pnrisc.dnsc.ro, the source of an alert on dnsc.ro, e-mailing us) hand over to Phone, the browser or Mail, only when you tap them. From there the rules of those apps and sites apply.</li>
+</ul>
+
+<h2>The browser extension</h2>
+<h3>Consent to automatic checking</h3>
+<ul>
+<li><strong>How you give it:</strong> on install (or on the first update that brings this screen), the extension opens a page of its own that explains what it does and asks you. Automatic checking starts only if you press “I agree”. You can also turn it on later, from the Tepix button.</li>
+<li><strong>Without consent:</strong> the extension does not check, keep or mark the addresses of the pages you open, and does not download rules or alerts. You can still check a link that you type or paste into its panel, with the rules it already has.</li>
+<li><strong>How you withdraw it:</strong> open the Tepix panel in the browser's toolbar and press “Turn off automatic checking”. Checking stops, no new download starts (one already in progress may finish), and the results and addresses kept for open tabs, the “Continue at my own risk” choices, the addresses in memory and the “!” marks on the icon are deleted. Whatever already reached your browser history stays there until you delete it. Uninstalling the extension deletes its storage.</li>
+</ul>
+<h3>Why each permission is needed</h3>
+<ul>
+<li><code>webNavigation</code>: to learn the address of the page you open in a tab and check it. Your browser may describe this permission as access to your browsing history. The extension uses page addresses on the spot, on your computer, and does not send them anywhere. It does not read page content.</li>
+<li><code>storage</code>: to keep the rules and alerts data, the time of the last check and, for the length of the session, the result for open tabs.</li>
+<li>access to <code>https://tepix-app.github.io/*</code>: to download the data files from the server above. It is the only server it has access to.</li>
+</ul>
+<h3>What the extension keeps</h3>
+<ul>
+<li><strong>Persistently</strong> (<code>storage.local</code>): the two downloaded datasets with their version files, the time of the last check and your answer to the consent screen (yes or no, with the version of the question). Nothing about visited pages.</li>
+<li><strong>For the browser session</strong> (<code>storage.session</code>, emptied when the browser closes): for each open tab, the address of the current web page (first 2048 characters), the result of the check, the reasons, the domain and, where relevant, the official address. It is replaced when you open another page in the tab and deleted when you close the tab. The domains for which you chose “Continue at my own risk” are kept here too, per tab; they are deleted when you close the tab.</li>
+<li><strong>In memory</strong>: at most 200 recently checked full addresses, each with its result. Closing the tab does not remove them. They are lost when the browser stops the extension's process and emptied when new data arrives.</li>
+</ul>
+<h3>What stays in the browser's history</h3>
+<p>The extension's warning page receives the high-risk page's address inside its own address, so that it can show it to you. Your browser may keep that address in its history, in restored tabs or in its sync, like any address you open. The extension cannot delete this; you can, from the browser's history.</p>
+<h3>Private windows</h3>
+<p>The extension runs in private windows only if you allow it in the browser's settings. If you do, the addresses of pages in private tabs go into the same session state and the same memory described above, together with those from ordinary tabs. A tab's state is deleted when you close the tab, but addresses held in memory can remain after you close the private window, until the browser stops the extension's process.</p>
+<h3>Chrome Web Store: Limited Use</h3>
+<p>The use of information received from Google APIs will adhere to the Chrome Web Store User Data Policy, including the Limited Use requirements. Page addresses are used only to check them for signs of a scam and to show you the result. We do not sell or transfer them, do not use them for ads or to assess creditworthiness, and no person at our end can read them, because they do not reach us.</p>
+<h3>The reporting link</h3>
+<p>The extension's panel has a link to pnrisc.dnsc.ro. If you click it, the browser opens the DNSC website and that site's rules apply. The number 1911 is shown as text.</p>
+<h3>A link typed in the panel</h3>
+<p>A link you type in the extension's panel is checked on the spot. The extension does not send, open or save it.</p>
+
+<h2>What we do not do</h2>
+<ul>
+<li>No accounts and no sign-up.</li>
+<li>No usage statistics, no tracking, and no code of ours or of a third party that sends us error reports. If you have chosen in iOS to share diagnostic data with developers, Apple may make reports about app crashes available to us.</li>
+<li>No ads.</li>
+<li>We do not sell or share data about you.</li>
+</ul>
+<p>Apple, Google, Microsoft and Mozilla may collect data through their stores, system or browser under their own policies and your settings. That does not go through Tepix.</p>
+
+<h2>If you write to us</h2>
+<p>When you e-mail us, we receive your e-mail address and whatever you wrote or attached. We use the message only to answer you and to correct the rules. The legal basis is our legitimate interest in answering people who write to us and in fixing Tepix. The mailbox is hosted by Google (Gmail). We keep messages for at most 12 months, or delete them sooner if you ask. Do not send us passwords, codes or card details.</p>
+
+<h2>Who is responsible for the data, and your rights</h2>
+<p>The controller is the Tepix team, reachable at <a href="mailto:appsupportap@gmail.com">appsupportap@gmail.com</a>. For the data in an e-mail you sent us you can ask for access, correction, deletion or restriction of processing, and you can object to the processing. Write to the same address; we answer within one month. You also have the right to complain to the Romanian data protection authority, ANSPDCP (dataprotection.ro), or to the authority in your country.</p>
+
+<h2>Limits</h2>
+<p>This page describes what Tepix does with data. It promises nothing about the results of a check: when Tepix finds no signs of fraud, this is not a guarantee.</p>
+
+<h2>Changes and contact</h2>
+<p>If anything written here changes, we will update the page and the date at the top. Questions: <a href="mailto:appsupportap@gmail.com">appsupportap@gmail.com</a>.</p>
+<p>Tepix is not affiliated with DNSC, ANAF, Ghișeul.ro, any bank or any courier company.</p>
+</section>
+</main>
+</body>
+</html>
